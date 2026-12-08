@@ -162,6 +162,22 @@ también varía. Por eso no se pueden pasar de un móvil a otro.
 (`backup_rules.xml` y `data_extraction_rules.xml`), para que no se restaure en un móvil nuevo con un sensor distinto.
 Al cambiar de móvil hay que volver a calibrar.
 
+## 🧪 Tests de unidad
+
+Hay tests de unidad en las tres capas, con **JUnit 4**, **Truth** (`assertThat`) y **Mockito**
+para simular Firebase, SharedPreferences, los puertos y las vistas. Se ejecutan en el ordenador,
+sin emulador:
+
+```
+./gradlew test
+```
+
+| Módulo | Qué se prueba | Explicación |
+|---|---|---|
+| `:domain` | modelo y casos de uso con los puertos simulados | [`docs/20`](docs/20_tests_dominio.md) |
+| `:data` | mappers y repositorios con Firebase simulado | [`docs/21`](docs/21_tests_datos.md) |
+| `:app` | `TaskRunner`, UiModels y Presenters | [`docs/22`](docs/22_tests_presentacion.md) |
+
 ## 🔐 Permisos
 
 | Permiso | Motivo |
