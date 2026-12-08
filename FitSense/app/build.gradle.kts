@@ -51,7 +51,10 @@ dependencies {
     implementation(libs.firebase.analytics)
 
 
+    // Tests de unidad: los Presenters con la vista y los casos de uso simulados con Mockito
     testImplementation(libs.junit)
+    testImplementation(libs.truth)
+    testImplementation(libs.mockito.core)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
 }
