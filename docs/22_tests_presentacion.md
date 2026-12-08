@@ -38,7 +38,7 @@ ejercicio en orden y las calibraciones propias marcadas.
 |---|---|---|
 | `:domain` | 47 | `./gradlew :domain:test` |
 | `:data` | 28 | `./gradlew :data:testDebugUnitTest` |
-| `:app` | 28 (más el `ExampleUnitTest` de la plantilla) | `./gradlew :app:testDebugUnitTest` |
+| `:app` | 27 (más el `ExampleUnitTest` de la plantilla) | `./gradlew :app:testDebugUnitTest` |
 
 Todos a la vez: `./gradlew test`. Las Activities, el servicio de sensores y el login real con
 Firebase necesitan Android: eso son tests instrumentados (`androidTest`), con Espresso o
